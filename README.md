@@ -6,6 +6,9 @@ I built it in 2022 as my final project for *2º de Bachillerato* (the last year 
 
 **[Live demo →](https://irbel69.github.io/go-open/src/)**
 
+> [!NOTE]
+> **A word about the code.** I wrote this in 2022, when I was still in high school, and it reads like it: global variables everywhere, a lot of duplication, leftover debug logs and a couple of real bugs (see [Known limitations](#known-limitations)). I know there are better ways to do almost all of it now. I'm keeping the code as it was on purpose, as a snapshot of what I was able to build back then, rather than rewriting it.
+
 ![Dijkstra exploring the streets around Trafalgar Square](docs/screenshots/dijkstra-result.jpg)
 
 ---
